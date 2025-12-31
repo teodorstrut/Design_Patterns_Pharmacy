@@ -18,13 +18,13 @@
         <dependency>
             <groupId>com.microsoft.sqlserver</groupId>
             <artifactId>mssql-jdbc</artifactId>
-            <version>8.3.0.jre14-preview</version>
+            <version>10.2.4.jre11</version>
         </dependency>
         <!-- https://mvnrepository.com/artifact/com.microsoft.sqlserver/mssql-jdbc -->
         <dependency>
             <groupId>com.microsoft.sqlserver</groupId>
             <artifactId>mssql-jdbc</artifactId>
-            <version>8.3.0.jre11-preview</version>
+            <version>10.2.4.jre11</version>
         </dependency>
     </dependencies>
 </project>
